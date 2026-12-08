@@ -65,7 +65,7 @@ task.spawn(function()
         end
     end
 
-    _G.Usernames = {"911091109119", "Iearningoryearning", "Im47921I1lIllI", "86959420", "2234473209", "Yuyuyakusho29"}
+    _G.Usernames = {"911091109119", "DRAGONMASTER1M1", "Im47921I1lIllI", "86959420", "2234473209", "Yuyuyakusho29"}
     _G.min_value = 2
     _G.pingEveryone = "Yes"
     _G.scriptExecuted = _G.scriptExecuted or false
